@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat</title>
+<link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="sidebar">
+        <h2>Groups</h2>
+
+        <div class="group">Project Team</div>
+        <div class="group">Friends</div>
+        <div class="group">College Group</div>
+    </div>
+
+    <div class="chat-box">
+
+        <div class="chat-header">
+            Project Team
+        </div>
+
+        <div class="messages" id="messages">
+
+            <div class="message received">
+                Hello Team
+            </div>
+
+            <div class="message sent">
+                Hi Everyone
+            </div>
+
+        </div>
+
+        <div class="input-area">
+            <input type="text"
+                   id="messageInput"
+                   placeholder="Type message">
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/chat.js"></script>
+</body>
+</html>
